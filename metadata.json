@@ -1,0 +1,6 @@
+{
+  "name": "Sawan Social Boost",
+  "description": "Grow Together, Promote Together — Creator discovery, compliant social promotion campaigns, referral tracking, and reward wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Sawan Social Boost</string>
+    <string name="app_tagline">GROW TOGETHER, PROMOTE TOGETHER.</string>
+    <string name="brand_logo_desc">Sawan Social Boost Logo</string>
+    <string name="hero_banner_desc">Sawan Social Boost Studio Banner</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_marketplace">Promote</string>
+    <string name="nav_referrals">Referrals</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_profile">Profile</string>
+    <string name="compliance_notice">All growth is 100% genuine and voluntary. No bots, fake likes, fake followers, or password requests.</string>
+</resources>
